@@ -1,0 +1,25 @@
+{
+  "name": "FinBuddy — money, made mindful",
+  "short_name": "FinBuddy",
+  "description": "A calmer way to understand your money.",
+  "start_url": "/FinBuddy/",
+  "scope": "/FinBuddy/",
+  "display": "standalone",
+  "background_color": "#f0f3ed",
+  "theme_color": "#f0f3ed",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/FinBuddy/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/FinBuddy/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
